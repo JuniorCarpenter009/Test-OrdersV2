@@ -1,0 +1,104 @@
+# ------------------------------
+# OS / Editor
+# ------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+
+# ------------------------------
+# Visual Studio
+# ------------------------------
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ------------------------------
+# Build output
+# ------------------------------
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+TestResults/
+*.trx
+
+# ------------------------------
+# .NET / ASP.NET
+# ------------------------------
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# User secrets
+**/Properties/serviceDependencies*.json
+**/Properties/serviceDependencies.*.json
+**/Properties/launchSettings.json
+
+# EF / generated
+*.dbmdl
+*.jfm
+*.cache
+*.pdb
+
+# ------------------------------
+# Node / React / Vite
+# ------------------------------
+node_modules/
+dist/
+build/
+coverage/
+.npm/
+.eslintcache
+
+# Vite
+vite.config.ts.timestamp-*
+*.tsbuildinfo
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# ------------------------------
+# Package managers
+# ------------------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ------------------------------
+# Temporary files
+# ------------------------------
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ------------------------------
+# Azure / secrets / certificates
+# ------------------------------
+*.publishsettings
+*.pubxml.user
+*.pfx
+*.snk
+
+# ------------------------------
+# Ignore local databases if any
+# ------------------------------
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# ------------------------------
+# Misc
+# ------------------------------
+_ReSharper*/
+*.DotSettings.user
